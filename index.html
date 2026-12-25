@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premkumar Sidray Patil - Student Portfolio</title>
+  <meta name="description" content="Portfolio and resume of Premkumar Sidray Patil, Computer Science & Engineering student at Maratha Mandal Engineering College, Belagavi.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#profile" class="brand">Premkumar Patil</a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#profile" class="active">Profile</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="#qr-code">QR Code</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Profile Card -->
+    <section id="profile" class="card profile-section">
+      <img
+        src="assets/profile.jpg"
+        alt="Profile photo of Premkumar Sidray Patil"
+        class="profile-photo"
+      >
+      <h1>Premkumar Sidray Patil</h1>
+      <p class="profile-role">Computer Science &amp; Engineering Student</p>
+      <p class="profile-college">Maratha Mandal Engineering College, Belagavi, Karnataka</p>
+      <div class="profile-meta">5th Semester | CGPA: 8.02 | VTU</div>
+    </section>
+
+    <!-- Resume Card -->
+    <section id="resume" class="card resume-section">
+      <h2>Resume</h2>
+      <p>Click below to open my resume on a dedicated page or download the PDF directly.</p>
+      <div class="btn-group">
+        <a href="resume.html" class="btn btn-primary">View Resume</a>
+        <a
+          href="assets/Premkumar_Patil_Resume.pdf"
+          download="Premkumar_Patil_Resume.pdf"
+          id="downloadResumeLink"
+          class="btn btn-secondary"
+        >Download Resume (PDF)</a>
+      </div>
+      <p id="downloadStatus" class="status-message" aria-live="polite"></p>
+    </section>
+
+    <!-- QR Code Card -->
+    <section id="qr-code" class="card qr-section">
+      <h2>Portfolio QR Code</h2>
+      <p>Scan this QR code with any phone camera to open my portfolio directly.</p>
+      <div class="qr-frame">
+        <img
+          src="assets/portfolio-qr.png"
+          alt="QR code linking to Premkumar Sidray Patil's portfolio"
+          class="qr-image"
+        >
+      </div>
+      <p class="qr-url">
+        Portfolio URL:
+        <a href="https://prempatil72.github.io/resume/" target="_blank" rel="noopener noreferrer">
+          https://prempatil72.github.io/resume/
+        </a>
+      </p>
+      <div class="btn-group">
+        <a
+          href="assets/portfolio-qr.png"
+          download="Premkumar_Patil_Portfolio_QR.png"
+          id="downloadQrLink"
+          class="btn btn-primary"
+        >Download QR Code (PNG)</a>
+      </div>
+      <p id="qrStatus" class="status-message" aria-live="polite"></p>
+    </section>
+
+    <!-- Contact Card -->
+    <section id="contact" class="card">
+      <h2>Contact &amp; Online Profiles</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Belagavi, Karnataka, India</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <a href="tel:+918217567635" class="contact-value">8217567635</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:premspatil27@gmail.com" class="contact-value">premspatil27@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <a
+            href="https://github.com/Prempatil72"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-value"
+          >github.com/Prempatil72</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <a
+            href="https://www.linkedin.com/in/prem-patil-1122233a1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-value"
+          >linkedin.com/in/prem-patil-1122233a1</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Premkumar Sidray Patil &mdash; Computer Science &amp; Engineering Portfolio
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
